@@ -1,58 +1,63 @@
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Hi+I'm+Sahithi+👋;AI+Enthusiast+🤖;Full+Stack+Developer+💻;Building+with+RAG+and+LLMs+🚀">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&pause=1000&color=FF69B4&center=true&vCenter=true&width=900&lines=Sahithi+Achyutha+Ishwarya+Kalla;AI+Developer+%7C+Full+Stack+Developer;Building+Intelligent+Applications+with+LLMs+and+RAG;Passionate+about+Learning+and+Innovation" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Sahithi Achyutha Ishwarya Kalla</h1>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Sahithi-0506&label=Profile+Views&color=ff69b4&style=for-the-badge"/>
+</p>
 
-<h3 align="center">AI Enthusiast | Full Stack Developer | RAG Developer | B.Tech IT Student</h3>
+<h1 align="center">👋 Hello, I'm Sahithi Achyutha Ishwarya Kalla</h1>
+
+<h3 align="center">
+B.Tech Information Technology Student • AI Developer • Full Stack Developer • RAG Enthusiast
+</h3>
 
 ---
 
-## 👩‍💻 About Me
+## 🚀 About Me
 
-🎓 B.Tech Information Technology Student at SVECW
+🎓 B.Tech Information Technology Student at **Shri Vishnu Engineering College for Women (SVECW)**
+
+💡 Passionate about building AI-powered applications that solve real-world problems.
 
 🌱 Currently Learning:
 - Generative AI
-- RAG Systems
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
 - Agentic AI
 - Full Stack Development
 
-💡 Interested In:
-- AI Applications
-- LLMs
-- Machine Learning
-- Backend Development
-
-🏆 Achievements:
+🏆 Highlights:
 - Ericsson Girl Empowering Scholarship Recipient
 - Hacktoberfest Super Contributor
 - Multiple Hackathon Participant & Finalist
-
-📫 Reach Me:
-- LinkedIn: www.linkedin.com/in/sahithi-achyutha-ishwarya-kalla
-- GitHub: github.com/Sahithi-0506
+- Open Source Enthusiast
 
 ---
 
-## 🚀 Tech Stack
+## 🛠️ Tech Stack
 
 ### Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge)
+![C](https://img.shields.io/badge/C-blue?style=for-the-badge)
 
 ### Web Development
+
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 
 ### Backend & Database
+
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-black?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### AI & Data Science
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
 ![LangChain](https://img.shields.io/badge/LangChain-black?style=for-the-badge)
@@ -63,34 +68,63 @@
 ## 🌟 Featured Projects
 
 ### 🤖 Hybrid Academic RAG Assistant
+
 - Query Rewriting
-- Retrieval
-- Reranking
+- Semantic Retrieval
+- Cross-Encoder Reranking
 - Gemini Integration
-- ChromaDB
+- ChromaDB Vector Database
 
 ### 🎯 INTERN FIT
-- Internship Verification
+
+- Internship Verification System
 - Resume Skill Extraction
 - Skill Gap Analysis
+- Internship Matching Engine
 - Alumni Reviews
 
-### 🏦 ATM Project
+### 🏦 ATM Management System
+
 - Spring Boot
 - MySQL
-- Twilio OTP
-- Java Mail Notifications
+- Twilio OTP Verification
+- Email Notifications
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
-![Sahithi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sahithi-0506&show_icons=true)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sahithi-0506&show_icons=true&theme=default" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahithi-0506&layout=compact" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sahithi-0506&layout=compact)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sahithi-0506" />
+</p>
 
 ---
 
-## 💖 Fun Fact
+## 🏆 Achievements
 
-⚡ I love turning ideas into real-world AI applications and continuously learning new technologies.
+- Ericsson Girl Empowering Scholarship Recipient
+- Hacktoberfest Super Contributor
+- Runner-Up at 24-Hour Failathon
+- Top 10 Team – GDG TechSprint
+- Participant in National Level Hackathons
+
+---
+
+## 🤝 Connect With Me
+
+💼 LinkedIn: www.linkedin.com/in/sahithi-achyutha-ishwarya-kalla
+
+💻 GitHub: https://github.com/Sahithi-0506
+
+📧 Open to collaboration, learning opportunities, and innovative projects.
+
+---
+
+## ✨ Motto
+
+> Building. Learning. Improving. Repeating. 🚀
